@@ -1,13 +1,13 @@
-name = ""check""
-defaultTargets = [""A159619""]
+name = "check"
+defaultTargets = ["A159619"]
 
 [[require]]
-name = ""mathlib""
-scope = ""leanprover-community""
-rev = ""v4.36.0""
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.36.0"
 
 [[lean_lib]]
-name = ""OMAStatements""
+name = "OMAStatements"
 
 [[lean_lib]]
-name = ""A159619""
+name = "A159619"
